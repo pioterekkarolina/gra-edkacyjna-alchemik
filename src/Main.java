@@ -8,7 +8,7 @@ import java.io.IOException;
 public class Main extends JFrame {
     public Main(){
         setTitle("alchemik");
-        setSize(1000, 650);
+        setSize(1500, 1150);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
@@ -19,8 +19,8 @@ public class Main extends JFrame {
         tlo.setBorder(BorderFactory.createEmptyBorder(65, 50, 50, 50));
 
         // Tytul gry
-        JLabel tytul = new JLabel("ALCHEMIK");
-        tytul.setFont(new Font("Serif", Font.BOLD, 54));
+        JLabel tytul = new JLabel("Alchemik");
+        tytul.setFont(MojeCzcionki.CzcionkaUnifraktur(70));
         tytul.setForeground(new Color(226, 185, 105));
         tytul.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -28,7 +28,7 @@ public class Main extends JFrame {
         JLabel ostrzezenie = new JLabel(
                 "Poznaj nature skladnikow, zanim odwazysz sie je polaczyc."
         );
-        ostrzezenie.setFont(new Font("Serif", Font.ITALIC, 15));
+        ostrzezenie.setFont(MojeCzcionki.CzcionkaUnifraktur(30));
         ostrzezenie.setForeground(new Color(177, 157, 180));
         ostrzezenie.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -76,7 +76,7 @@ public class Main extends JFrame {
     private JButton utworzPrzycisk(String tekst) {
         JButton przycisk = new JButton(tekst);
 
-        przycisk.setFont(new Font("Serif", Font.BOLD, 20));
+        przycisk.setFont(MojeCzcionki.CzcionkaUnifraktur(40));
         przycisk.setForeground(new Color(239, 216, 166)); // jasnozloty tekst
         przycisk.setBackground(new Color(75, 51, 58));    // ciemny bordowy
         przycisk.setFocusPainted(false);                  // bez ramki focusu

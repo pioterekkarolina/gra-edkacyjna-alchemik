@@ -8,7 +8,7 @@ public class KsięgaAlchemika extends JFrame {
 
         // Ustawienia okna
         setTitle("Księga Alchemika");
-        setSize(1000, 650);
+        setSize(1500, 1150);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLocationRelativeTo(null);
 
@@ -57,12 +57,6 @@ public class KsięgaAlchemika extends JFrame {
                         "║                                                          ║\n" +
                         "║  Fr  Ra  Ac* Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og║\n" +
                         "║                                                          ║\n" +
-                        "╠══════════════════════════════════════════════════════════╣\n" +
-                        "║ LANTANOWCE                                               ║\n" +
-                        "║ La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu            ║\n" +
-                        "║                                                          ║\n" +
-                        "║ AKTYNOWCE                                                ║\n" +
-                        "║ Ac Th Pa U  Np Pu Am Cm Bk Cf Es Fm Md No Lr            ║\n" +
                         "╠══════════════════════════════════════════════════════════╣\n" +
                         "║                                                          ║\n" +
                         "║             ⚗ SCIENTIA EST POTENTIA ⚗                   ║\n" +

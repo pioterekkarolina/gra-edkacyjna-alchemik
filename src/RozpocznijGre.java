@@ -9,7 +9,7 @@ public class RozpocznijGre extends JFrame {
 
         // Ustawienia okna
         setTitle("Wybierz swój poziom");
-        setSize(1000, 650);
+        setSize(1500, 1150);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
