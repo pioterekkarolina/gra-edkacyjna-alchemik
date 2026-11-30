@@ -31,19 +31,20 @@ public class RozpocznijGre extends JFrame {
         JButton wyjscie = utworzPrzycisk("Wyjście");
 
         // Co się stanie po kliknięciu
-        poziom1.addActionListener(e ->
-                JOptionPane.showMessageDialog(
-                        this,
-                        "Wkrótce rozpocznie się Twoja przygoda!"
-                )
-        );
+        poziom1.addActionListener(e -> {
+            Poziom1 gra1 = new Poziom1();
+            gra1.setVisible(true);
 
-        poziom2.addActionListener(e ->
-                JOptionPane.showMessageDialog(
-                        this,
-                        "Wybrano poziom 2!"
-                )
-        );
+            this.dispose();
+
+        });
+
+        poziom2.addActionListener(e -> {
+            Poziom2 gra2 = new Poziom2();
+            gra2.setVisible(true);
+
+            this.dispose();
+        });
 
         powrot.addActionListener(e -> {
             Main menu = new Main();

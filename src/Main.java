@@ -6,6 +6,7 @@ import java.io.IOException;
 
 
 public class Main extends JFrame {
+
     public Main(){
         setTitle("alchemik");
         setSize(1500, 1150);
@@ -28,7 +29,7 @@ public class Main extends JFrame {
         JLabel ostrzezenie = new JLabel(
                 "Poznaj nature skladnikow, zanim odwazysz sie je polaczyc."
         );
-        ostrzezenie.setFont(MojeCzcionki.CzcionkaUnifraktur(30));
+        ostrzezenie.setFont(MojeCzcionki.CzcionkaUnifraktur(40));
         ostrzezenie.setForeground(new Color(177, 157, 180));
         ostrzezenie.setAlignmentX(Component.CENTER_ALIGNMENT);
 
